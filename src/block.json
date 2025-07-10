@@ -1,0 +1,9 @@
+{
+    "apiVersion": 2,
+    "name": "temphist/widget",
+    "title": "TempHist Widget",
+    "category": "widgets",
+    "icon": "cloud",
+    "editorScript": "file:./index.js"
+  }
+  
